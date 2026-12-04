@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "source": "Bank of Canada / Market Data",
   "rates": {
-    "goc2y": 3.44,
+    "goc2y": 3.45,
     "goc5y": 3.61,
     "goc10y": 3.84,
     "cmb5y": 3.82,
@@ -13,31 +13,31 @@
   },
   "history": {
     "goc2y": {
-      "prevClose": 3.39,
-      "weekAgo": 3.23,
+      "prevClose": 3.44,
+      "weekAgo": 3.27,
       "monthAgo": 2.94,
       "yearAgo": 2.45
     },
     "goc5y": {
-      "prevClose": 3.56,
-      "weekAgo": 3.40,
+      "prevClose": 3.61,
+      "weekAgo": 3.44,
       "monthAgo": 3.18,
       "yearAgo": 2.63
     },
     "goc10y": {
-      "prevClose": 3.79,
-      "weekAgo": 3.64,
+      "prevClose": 3.84,
+      "weekAgo": 3.69,
       "monthAgo": 3.53,
       "yearAgo": 2.85
     },
     "cmb5y": {
-      "prevClose": 3.77,
+      "prevClose": 3.82,
       "weekAgo": 3.61,
       "monthAgo": 3.39,
       "yearAgo": 2.74
     },
     "cmb10y": {
-      "prevClose": 4.12,
+      "prevClose": 4.17,
       "weekAgo": 3.97,
       "monthAgo": 3.74,
       "yearAgo": 3.00
