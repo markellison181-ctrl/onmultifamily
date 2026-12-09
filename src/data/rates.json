@@ -1,44 +1,44 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "source": "Bank of Canada / Market Data",
   "rates": {
-    "goc2y": 3.36,
-    "goc5y": 3.51,
-    "goc10y": 3.75,
-    "cmb5y": 3.72,
-    "cmb10y": 4.08,
+    "goc2y": 3.35,
+    "goc5y": 3.48,
+    "goc10y": 3.71,
+    "cmb5y": 3.69,
+    "cmb10y": 4.04,
     "bankRate": 2.50,
     "usTreasury5y": 4.84,
     "usTreasury10y": 5.01
   },
   "history": {
     "goc2y": {
-      "prevClose": 3.38,
-      "weekAgo": 3.39,
+      "prevClose": 3.36,
+      "weekAgo": 3.44,
       "monthAgo": 2.94,
       "yearAgo": 2.45
     },
     "goc5y": {
-      "prevClose": 3.53,
-      "weekAgo": 3.56,
+      "prevClose": 3.51,
+      "weekAgo": 3.61,
       "monthAgo": 3.18,
       "yearAgo": 2.63
     },
     "goc10y": {
-      "prevClose": 3.77,
-      "weekAgo": 3.79,
+      "prevClose": 3.75,
+      "weekAgo": 3.84,
       "monthAgo": 3.53,
       "yearAgo": 2.85
     },
     "cmb5y": {
-      "prevClose": 3.74,
-      "weekAgo": 3.77,
+      "prevClose": 3.72,
+      "weekAgo": 3.82,
       "monthAgo": 3.39,
       "yearAgo": 2.74
     },
     "cmb10y": {
-      "prevClose": 4.10,
-      "weekAgo": 4.12,
+      "prevClose": 4.08,
+      "weekAgo": 4.17,
       "monthAgo": 3.74,
       "yearAgo": 3.00
     },
@@ -49,13 +49,13 @@
       "yearAgo": 2.75
     },
     "usTreasury5y": {
-      "prevClose": 4.71,
+      "prevClose": 4.84,
       "weekAgo": 4.74,
       "monthAgo": 4.10,
       "yearAgo": 3.95
     },
     "usTreasury10y": {
-      "prevClose": 4.92,
+      "prevClose": 5.01,
       "weekAgo": 4.95,
       "monthAgo": 4.50,
       "yearAgo": 4.35
