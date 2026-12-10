@@ -7,7 +7,7 @@
     "goc10y": 3.62,
     "cmb5y": 3.57,
     "cmb10y": 3.95,
-    "bankRate": 2.50,
+    "bankRate": 2.75,
     "usTreasury5y": 4.84,
     "usTreasury10y": 5.01
   },
@@ -45,8 +45,8 @@
     "bankRate": {
       "prevClose": 2.50,
       "weekAgo": 2.50,
-      "monthAgo": 2.25,
-      "yearAgo": 2.75
+      "monthAgo": 2.50,
+      "yearAgo": 2.25
     },
     "usTreasury5y": {
       "prevClose": 4.84,
