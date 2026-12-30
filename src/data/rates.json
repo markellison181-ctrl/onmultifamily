@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "source": "Bank of Canada / Market Data",
   "rates": {
-    "goc2y": 3.24,
-    "goc5y": 3.40,
-    "goc10y": 3.70,
-    "cmb5y": 3.62,
-    "cmb10y": 4.04,
+    "goc2y": 3.27,
+    "goc5y": 3.43,
+    "goc10y": 3.74,
+    "cmb5y": 3.65,
+    "cmb10y": 4.08,
     "bankRate": 2.75,
     "usTreasury5y": 4.87,
     "usTreasury10y": 5.04
@@ -14,7 +14,7 @@
   "history": {
     "goc2y": {
       "prevClose": 3.24,
-      "weekAgo": 3.28,
+      "weekAgo": 3.27,
       "monthAgo": 2.94,
       "yearAgo": 2.45
     },
